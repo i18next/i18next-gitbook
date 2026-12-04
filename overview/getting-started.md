@@ -42,10 +42,6 @@ import i18next from '@i18next/i18next' // when installed via JSR: deno add jsr:@
 // or import i18next from 'https://cdn.jsdelivr.net/gh/i18next/i18next/src/index.js'
 ```
 
-{% hint style="success" %}
-In [this tutorial blog post](https://www.locize.com/blog/i18n-for-deno-with-i18next/?utm_source=i18next_com\&utm_medium=gitbook\&utm_campaign=overview_getting_started) you can check out how this works.[<br>](https://www.locize.com/blog/i18n-for-deno-with-i18next/?utm_source=i18next_com\&utm_medium=gitbook\&utm_campaign=overview_getting_started)[![](../.gitbook/assets/deno_i18next.jpg)](https://www.locize.com/blog/i18n-for-deno-with-i18next/?utm_source=i18next_com\&utm_medium=gitbook\&utm_campaign=overview_getting_started)
-{% endhint %}
-
 ## Load from CDN
 
 You can also directly add a script tag loading i18next from one of the CDNs providing it:

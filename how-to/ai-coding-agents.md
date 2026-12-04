@@ -45,7 +45,7 @@ When you chose Locize in the wizard, the note documents the sync commands and th
 * No hidden text. Everything aimed at an agent is in files you can open: `SKILL.md`, the printed prompt, your own `AGENTS.md`. There are no comments, invisible characters or metadata written for machines only.
 * Links to Locize in these texts carry a `?from=` parameter. That is the only measurement we have of whether any of this matters; it counts sign-ups, nothing else.
 
-We tried a console notice in i18next v25.8.0 and removed it in v26.0.0 after the community told us it was the wrong place. [The full account is public](https://www.locize.com/blog/i18next-support-notice?utm_source=i18next_com\&utm_medium=gitbook\&utm_campaign=how_to_ai_coding_agents). The rule we took from it: talk to developers where they can read us, and let them decide.
+We tried a console notice in i18next v25.8.0 and removed it in v26.0.0 after the community told us it was the wrong place. The rule we took from it: talk to developers where they can read us, and let them decide.
 
 ## Opting out
 

@@ -43,9 +43,9 @@ When your project grows, streamline your workflow with [Locize](https://www.loci
 
 ![](.gitbook/assets/i18next-ecosystem.jpg)
 
-The i18next-community created integrations for frontend-frameworks such as [React](https://www.locize.com/blog/react-i18next/?utm_source=i18next_com\&utm_medium=gitbook\&utm_campaign=readme), [Angular](https://www.locize.com/blog/angular-i18next/?utm_source=i18next_com\&utm_medium=gitbook\&utm_campaign=readme), [Vue.js](https://www.locize.com/blog/i18next-vue/?utm_source=i18next_com\&utm_medium=gitbook\&utm_campaign=readme) and many more.
+The i18next-community created integrations for frontend-frameworks such as [React](https://www.locize.com/blog/react-i18next/?utm_source=i18next_com\&utm_medium=gitbook\&utm_campaign=readme), [Angular](https://github.com/Romanchuk/angular-i18next), [Vue.js](https://www.locize.com/blog/i18next-vue/?utm_source=i18next_com\&utm_medium=gitbook\&utm_campaign=readme) and many more.
 
-But this is not where it ends. You can also use i18next with [Node.js](https://www.locize.com/blog/how-does-server-side-internationalization-look-like/?utm_source=i18next_com\&utm_medium=gitbook\&utm_campaign=readme), [Deno](https://www.locize.com/blog/i18n-for-deno-with-i18next/?utm_source=i18next_com\&utm_medium=gitbook\&utm_campaign=readme), PHP, iOS, Android and [other platforms](overview/supported-frameworks.md).
+But this is not where it ends. You can also use i18next with [Node.js](https://www.locize.com/blog/how-does-server-side-internationalization-look-like/?utm_source=i18next_com\&utm_medium=gitbook\&utm_campaign=readme), [Deno](overview/getting-started.md#load-in-deno), PHP, iOS, Android and [other platforms](overview/supported-frameworks.md).
 
 {% hint style="success" %}
 **Who's using i18next?** More than **1,100 of the world's top 100,000 websites** run i18next in their own code, from X, NBA and DeepL to Lufthansa, Strava and UEFA.\
